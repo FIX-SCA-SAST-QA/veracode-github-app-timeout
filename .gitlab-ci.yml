@@ -12,7 +12,6 @@ include:
     file:
       - "shared-services-ecr-publishing.yaml"
 
-
 variables:
   PIPELINE_SCAN_TARGET: "${CI_PROJECT_NAME}.zip"
   VERACODE_API_KEY_ID: "${VERACODE_API_KEY_ID}"
