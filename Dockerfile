@@ -13,7 +13,6 @@ ENV KAFKA_TOPIC=test-topic
 
 ENV MONGO_DB_URL=mongodb://host.docker.internal:27017
 ENV MONGO_DB_NAME=repo_tools_ci
-
 ENV AWS_REGION=us-east-1
 ENV AWS_S3_BUCKET_NAME=test-bucket-name
 ENV AWS_SQS_QUEUE_NAME=test-queue-name
